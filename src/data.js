@@ -56,7 +56,7 @@ i just want us to keep understanding, and choosing each other, always.`,
 but as long as it’s with you, i know i’m right where i’m meant to be.`,
 
   // Indeks 11: Teks untuk Sampul Belakang
-  `hi fariz pradipta ! i just wanna say this.. 
+  `Jehan Fahira ! i just wanna say this.. 
 you’re my good parts, the calm in my chaos, my pink skies after the rain. even through thick and thin, i’ll always choose you!.
 you’re my destiny, and i’d do anything 4 u ! 
 i don’t know what forever means, but i know i want this — us, to last forever`,
